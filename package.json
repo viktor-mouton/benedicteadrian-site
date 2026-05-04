@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@sparticuz/chromium": "^147.0.2",
+    "@sparticuz/chromium": "^148.0.0",
     "@tailwindcss/vite": "^4.2.2",
     "@vitejs/plugin-react": "^6.0.1",
     "eslint": "^10.2.1",
