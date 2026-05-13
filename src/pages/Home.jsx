@@ -67,8 +67,56 @@ export default function Home() {
         subtitle="Sanger &bull; Artist &bull; Vokalpedagog"
         backgroundImage="/images/gallery/benedicte-esten-borgos-01.webp"
         imageAlt="Benedicte Adrian"
+        backgroundObjectPosition="center 15%"
         showScrollIndicator={false}
       />
+
+      {/* Announcement — Workshop Skien */}
+      <section className="bg-bg-elevated py-16 md:py-20">
+        <div className="mx-auto max-w-4xl px-6">
+          <AnimatedSection>
+            <div className="flex flex-col items-center gap-8 md:flex-row md:gap-12">
+              <img
+                src="/images/INTERESSERT%20I%20SANGTEKNIKK-2.jpeg"
+                alt="Interessert i sangteknikk? Workshop i Skien"
+                className="w-full max-w-sm rounded-2xl shadow-2xl md:w-1/2"
+              />
+              <div className="text-center md:text-left">
+                <p className="text-xs uppercase tracking-widest text-accent-gold">
+                  Kommende arrangement
+                </p>
+                <h2 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">
+                  Workshop i Skien
+                </h2>
+                <p className="mt-4 leading-relaxed text-text-secondary">
+                  Er du interessert i sangteknikk? Bli med på workshop med
+                  Benedicte Adrian i Skien — åpent for alle nivåer.
+                </p>
+                <dl className="mt-6 space-y-2 text-sm">
+                  <div className="flex flex-col sm:flex-row sm:gap-2">
+                    <dt className="font-semibold uppercase tracking-wider text-text-primary">Dato</dt>
+                    <dd className="text-text-secondary">7. juni 2026, kl. 13:00–15:30</dd>
+                  </div>
+                  <div className="flex flex-col sm:flex-row sm:gap-2">
+                    <dt className="font-semibold uppercase tracking-wider text-text-primary">Sted</dt>
+                    <dd className="text-text-secondary">Crux Tilja, Bøleveien 2, 3724 Skien</dd>
+                  </div>
+                  <div className="flex flex-col sm:flex-row sm:gap-2">
+                    <dt className="font-semibold uppercase tracking-wider text-text-primary">Pris</dt>
+                    <dd className="text-text-secondary">1 000 kr</dd>
+                  </div>
+                </dl>
+                <Link
+                  to="/kontakt"
+                  className="mt-8 inline-block rounded-lg bg-gradient-to-r from-accent-gold-dark via-accent-gold to-accent-gold-light px-8 py-3 text-sm font-semibold uppercase tracking-wider text-bg"
+                >
+                  Meld interesse
+                </Link>
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
 
       {/* Introduction */}
       <section className="py-24 md:py-32">

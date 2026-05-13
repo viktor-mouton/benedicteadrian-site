@@ -90,6 +90,7 @@ export default function HeroSection({
               ease: [0.22, 1, 0.36, 1],
             }}
             className="mt-6 max-w-2xl text-lg tracking-widest uppercase text-white sm:text-xl"
+            style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.6)' }}
           >
             {subtitle}
           </motion.p>
